@@ -1,0 +1,29 @@
+# Core Agentic AI Framework
+langgraph>=0.2.0
+langchain>=0.1.0
+langchain-anthropic>=0.1.0
+
+# Alternative: CrewAI (uncomment to try)
+# crewai>=0.1.0
+# crewai-tools>=0.1.0
+
+# LLM Integration
+anthropic>=0.25.0
+
+# Tools & Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Development Tools
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+ruff>=0.1.0
+
+# Git Integration
+gitpython>=3.1.0
+
+# Optional: Advanced features
+# redis>=5.0.0  # For persistent memory
+# chromadb>=0.4.0  # For vector memory

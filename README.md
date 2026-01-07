@@ -174,32 +174,9 @@ Results are saved to `output/` with:
 - Black (formatting)
 - Ruff (linting)
 
-## 📊 Project Stats
-
-- ✅ **5 Core Agents** fully implemented
-- ✅ **6 Tools** (file operations, git operations)
-- ✅ **~1,700 lines** of production Python code
-- ✅ **15+ unit tests** with pytest
-- ✅ **8 documentation files**
-- ✅ **2 example workflows**
-- ✅ **Full type hints** with Pydantic
-
-## 🤝 Contributing
-
-This is an educational project. To extend it:
-
-1. Read [NEXT_STEPS.md](NEXT_STEPS.md) for enhancement ideas
-2. Follow existing patterns in `src/agents/` and `src/tools/`
-3. Add tests for new features
-4. Update documentation
-
 ## 📝 License & Attribution
 
-Educational project for **TP GL4IA (SE4AI)** course.
-
-**Technologies:**
-- LangChain: https://python.langchain.com/
-- Anthropic Claude: https://docs.anthropic.com/
+Educational project for **IA Pour le Génie Logiciel** course.
 
 ## 🆘 Troubleshooting
 
@@ -213,5 +190,3 @@ pip install -r requirements.txt
 ```bash
 cat .env | grep ANTHROPIC_API_KEY
 ```
-
-**Need help?** Check [QUICKSTART.md](QUICKSTART.md) or [INDEX.md](INDEX.md)
